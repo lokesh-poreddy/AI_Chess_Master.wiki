@@ -1,0 +1,3 @@
+Welcome to the AI_Chess_Master wiki!
+
+AI_Chess_Master is an intelligent chess-playing web application powered by an advanced AI engine. It provides a seamless and interactive chess experience, allowing users to play against an AI opponent with real-time move analysis. The AI is designed to evaluate board positions and suggest the best possible moves, enhancing the player’s strategic thinking. With a clean and responsive interface, AI_Chess_Master ensures an engaging and user-friendly chess experience for players of all skill levels.
